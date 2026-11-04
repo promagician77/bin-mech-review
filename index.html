@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Force Budget — Sealed Lid Review</title>
+<meta name="description" content="Force budget for a sealed lid: gasket, closure, lid section and stability.">
+<style>:root{color-scheme:light dark}*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}img,svg,video{max-width:100%;height:auto}button,input,select,textarea{font:inherit;color:inherit}table{border-collapse:collapse}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+ --bg:#eef0f2;--panel:#fff;--panel2:#f6f8f9;--head:#e8ebee;--line:#d5dade;--line2:#b9c0c6;
+ --fg:#12161a;--fg2:#474f57;--fg3:#757e87;
+ --acc:#1f5fb4;--accbg:#e6eefa;
+ --ok:#2b6b45;--okbg:#e3f0e8;--warn:#8a6210;--warnbg:#faf0d9;
+ --bad:#a73a2f;--badbg:#fae8e5;--mute:#687078;--mutebg:#eceff2;
+ --sans:"IBM Plex Sans",ui-sans-serif,-apple-system,sans-serif;
+ --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#0d1013;--panel:#161a1e;--panel2:#1b2025;--head:#1b2025;--line:#2a3036;--line2:#3a424a;
+ --fg:#e6eaee;--fg2:#a8b1b9;--fg3:#7c858e;
+ --acc:#6ea2e8;--accbg:#13203a;
+ --ok:#73c094;--okbg:#132418;--warn:#d5a547;--warnbg:#282113;
+ --bad:#e0827a;--badbg:#2a1614;--mute:#8a929a;--mutebg:#1b2025;
+}}
+:root[data-theme="dark"]{
+ --bg:#0d1013;--panel:#161a1e;--panel2:#1b2025;--head:#1b2025;--line:#2a3036;--line2:#3a424a;
+ --fg:#e6eaee;--fg2:#a8b1b9;--fg3:#7c858e;
+ --acc:#6ea2e8;--accbg:#13203a;
+ --ok:#73c094;--okbg:#132418;--warn:#d5a547;--warnbg:#282113;
+ --bad:#e0827a;--badbg:#2a1614;--mute:#8a929a;--mutebg:#1b2025;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px 56px}
+header{border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:20}
+.hin{max-width:1200px;margin:0 auto;padding:9px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}
+.brand{font-weight:700;font-size:14px}
+.meta{font:500 11.5px var(--mono);color:var(--fg3)}
+.spacer{flex:1}
+button{font:inherit;color:inherit}
+.tgl{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:5px 10px;font:500 12px var(--sans);cursor:pointer}
+.banner{background:var(--warnbg);border:1px solid color-mix(in srgb,var(--warn) 42%,transparent);border-radius:7px;padding:9px 12px;margin:14px 0 0;font-size:12.5px;color:var(--fg2)}
+.banner b{color:var(--fg)}
+nav{display:flex;gap:2px;margin:15px 0 0;border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{background:none;border:0;border-bottom:2px solid transparent;padding:9px 13px;cursor:pointer;color:var(--fg3);font:600 13px var(--sans);white-space:nowrap}
+nav button[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--acc)}
+h2{font-size:15px;margin:20px 0 3px}
+h3{font-size:11.5px;margin:18px 0 7px;color:var(--fg3);text-transform:uppercase;letter-spacing:.08em}
+.note{color:var(--fg2);font-size:12.5px;margin:0 0 12px;max-width:80ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.card>.ch{padding:8px 12px;border-bottom:1px solid var(--line);background:var(--head);border-radius:8px 8px 0 0;font:600 12px var(--sans);display:flex;gap:10px;align-items:center}
+.card>.cb{padding:13px}
+.ch .meta{margin-left:auto}
+.grid{display:grid;gap:12px}
+@media(min-width:900px){.g2{grid-template-columns:1fr 1fr}.g32{grid-template-columns:1.2fr 1fr}}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font:500 12px/1.45 var(--mono)}
+th{text-align:right;font:600 10px var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--fg3);padding:6px 9px;border-bottom:1px solid var(--line2);white-space:nowrap}
+th.l,td.l{text-align:left}
+td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tr.hl td{background:var(--accbg)}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font:600 10px/1.8 var(--sans)}
+.p-ok{background:var(--okbg);color:var(--ok)}.p-warn{background:var(--warnbg);color:var(--warn)}
+.p-bad{background:var(--badbg);color:var(--bad)}.p-acc{background:var(--accbg);color:var(--acc)}
+label.f{font:600 10px var(--sans);text-transform:uppercase;letter-spacing:.05em;color:var(--fg3);display:block;margin-bottom:4px}
+.ctl{display:grid;gap:13px}
+@media(min-width:620px){.ctl{grid-template-columns:repeat(2,1fr)}}
+input[type=range]{width:100%;accent-color:var(--acc);margin:0}
+select{font:500 12px var(--mono);background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:5px 7px;width:100%}
+.val{font:600 12px var(--mono);color:var(--acc);float:right}
+.stats{display:grid;gap:9px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:680px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:10px 11px}
+.big{font:700 23px/1 var(--mono);letter-spacing:-.02em}
+.bigl{font:600 10px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--fg3);margin-top:6px}
+.verdict{border-radius:7px;padding:11px 13px;font-size:12.5px;margin-top:12px;line-height:1.6}
+.v-bad{background:var(--badbg);border:1px solid color-mix(in srgb,var(--bad) 40%,transparent)}
+.v-ok{background:var(--okbg);border:1px solid color-mix(in srgb,var(--ok) 40%,transparent)}
+.v-warn{background:var(--warnbg);border:1px solid color-mix(in srgb,var(--warn) 40%,transparent)}
+pre{font:500 11.5px/1.65 var(--mono);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:11px 13px;overflow:auto;margin:9px 0}
+code{font:500 12px var(--mono);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+ul{margin:8px 0;padding-left:20px}li{margin:5px 0;font-size:13px;color:var(--fg2)}li b{color:var(--fg)}
+.bar{height:20px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);overflow:hidden;position:relative}
+.bar i{display:block;height:100%;background:var(--acc)}
+.bar i.over{background:var(--bad)}
+footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--fg3);font-size:11.5px}
+</style>
+</head>
+<body>
+<header><div class="hin">
+ <span class="dot"></span><span class="brand">force budget</span>
+ <span class="meta" id="hmeta">sealed lid · ABS · worked example</span>
+ <span class="spacer"></span><button class="tgl" id="theme">dark</button>
+</div></header>
+
+<div class="wrap">
+<div class="banner"><b>Worked example, not your CAD.</b> Illustrative geometry. Every
+figure here is produced by <code>05_force_budget.js</code> and checked by
+<code>09_validation.js</code> (50 checks), so none of it is typed in by hand. Move the
+inputs and the whole budget re-runs. 4 November 2026.</div>
+
+<nav role="tablist">
+ <button role="tab" id="t1" aria-selected="true"  aria-controls="p1">Force budget</button>
+ <button role="tab" id="t2" aria-selected="false" aria-controls="p2">Lid section</button>
+ <button role="tab" id="t3" aria-selected="false" aria-controls="p3">Stability</button>
+ <button role="tab" id="t4" aria-selected="false" aria-controls="p4">Scope</button>
+</nav>
+
+<!-- ================= FORCE BUDGET ================= -->
+<section id="p1" role="tabpanel" aria-labelledby="t1">
+<h2>What it takes to hold the lid shut</h2>
+<p class="note">This is the calculation the other three areas hang off.
+<b>Switch the gasket from sponge to solid</b> and watch the magnet count. That one
+input is the difference between a lid a person closes with a finger and one that
+needs a lever.</p>
+
+<div class="grid g32">
+ <div class="card"><div class="ch">Inputs</div><div class="cb">
+  <div class="ctl">
+   <div><label class="f" for="i-per">Seal perimeter <span class="val" id="v-per">1160 mm</span></label>
+    <input type="range" id="i-per" min="400" max="2000" step="20" value="1160"></div>
+   <div><label class="f" for="i-wid">Gasket contact width <span class="val" id="v-wid">6.0 mm</span></label>
+    <input type="range" id="i-wid" min="2" max="12" step="0.5" value="6"></div>
+   <div><label class="f" for="i-cmp">Compression <span class="val" id="v-cmp">25%</span></label>
+    <input type="range" id="i-cmp" min="10" max="45" step="1" value="25"></div>
+   <div><label class="f" for="i-gap">Magnet air gap <span class="val" id="v-gap">0.30 mm</span></label>
+    <input type="range" id="i-gap" min="0" max="1.2" step="0.05" value="0.3"></div>
+   <div><label class="f" for="i-gsk">Gasket family</label>
+    <select id="i-gsk">
+     <option value="sponge_soft">closed-cell sponge, soft</option>
+     <option value="sponge_medium" selected>closed-cell sponge, medium</option>
+     <option value="sponge_firm">closed-cell sponge, firm</option>
+     <option value="solid_40shore">solid elastomer, 40 Shore A</option>
+     <option value="solid_60shore">solid elastomer, 60 Shore A</option>
+    </select></div>
+   <div><label class="f" for="i-mag">Magnet rated pull <span class="val" id="v-mag">35 N</span></label>
+    <input type="range" id="i-mag" min="10" max="120" step="5" value="35"></div>
+  </div>
+ </div></div>
+
+ <div class="card"><div class="ch">Result</div><div class="cb">
+  <div class="stats" style="grid-template-columns:repeat(2,1fr)">
+   <div class="stat"><div class="big" id="o-force">244</div><div class="bigl">closure force, N</div></div>
+   <div class="stat"><div class="big" id="o-kgf">24.8</div><div class="bigl">kgf</div></div>
+   <div class="stat"><div class="big" id="o-mag">19</div><div class="bigl">magnets needed</div></div>
+   <div class="stat"><div class="big" id="o-line">0.21</div><div class="bigl">line load, N/mm</div></div>
+  </div>
+  <div class="verdict" id="verdict"></div>
+ </div></div>
+</div>
+
+<h3>The same lid, every gasket family</h3>
+<div class="card"><div class="scroll"><table>
+<thead><tr><th class="l">Gasket</th><th>CFD @25%</th><th>Closure force</th><th>kgf</th><th>Magnets</th><th class="l">Reading</th></tr></thead>
+<tbody id="gtable"></tbody></table></div></div>
+
+<h3>Magnet pull against air gap</h3>
+<div class="card"><div class="cb">
+<div class="scroll"><table>
+<thead><tr><th>Gap</th><th>Pull each</th><th>Magnets</th><th class="l">What that gap is</th></tr></thead>
+<tbody id="gaptable"></tbody></table></div>
+<p class="note" style="margin:11px 0 0">A 0.3 mm gap is not a defect. It is a moulded
+lid, a moulded body, a gasket thickness tolerance and an assembly stack.
+<b>Magnets locate and align; something mechanical closes.</b></p>
+</div></div>
+</section>
+
+<!-- ================= LID SECTION ================= -->
+<section id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+<h2>The lid has to hold its own shape</h2>
+<p class="note">The gasket pushes up along the whole seal. Between latch points the
+lid bows, and where it bows the seal opens. <b>Span is the lever: the requirement
+scales with L to the fourth.</b></p>
+
+<div class="card"><div class="cb">
+ <div class="ctl">
+  <div><label class="f" for="i-span">Latch spacing <span class="val" id="v-span">200 mm</span></label>
+   <input type="range" id="i-span" min="60" max="400" step="10" value="200"></div>
+  <div><label class="f" for="i-defl">Allowed lid lift <span class="val" id="v-defl">0.50 mm</span></label>
+   <input type="range" id="i-defl" min="0.1" max="2" step="0.05" value="0.5"></div>
+  <div><label class="f" for="i-wall">Nominal wall <span class="val" id="v-wall">2.5 mm</span></label>
+   <input type="range" id="i-wall" min="1.5" max="3.5" step="0.1" value="2.5"></div>
+  <div><label class="f" for="i-mat">Material</label>
+   <select id="i-mat">
+    <option value="2300" selected>ABS, E = 2300 MPa</option>
+    <option value="5500">ABS + 20% glass, E = 5500 MPa</option>
+    <option value="1400">PP, E = 1400 MPa</option>
+   </select></div>
+ </div>
+ <pre id="ipre" style="margin-top:14px"></pre>
+ <div class="verdict" id="iverdict"></div>
+</div></div>
+
+<h3>Why the depth cannot come from a rib</h3>
+<div class="card"><div class="cb">
+<div class="scroll"><table>
+<thead><tr><th class="l">Moulding screen</th><th class="l">Rule</th><th>At 2.5 mm wall</th></tr></thead>
+<tbody>
+<tr><td class="l">Rib thickness</td><td class="l">&le; 0.6 &times; nominal</td><td>1.5 mm</td></tr>
+<tr><td class="l">Rib height</td><td class="l">&le; 3 &times; nominal</td><td>7.5 mm</td></tr>
+<tr><td class="l">Boss wall</td><td class="l">&le; 0.6 &times; nominal</td><td>1.5 mm</td></tr>
+<tr><td class="l">Draft, smooth</td><td class="l">&ge; 0.5&deg; per side</td><td>&mdash;</td></tr>
+<tr><td class="l">Draft, textured</td><td class="l">&ge; 1.5&deg; per side</td><td>&mdash;</td></tr>
+</tbody></table></div>
+<p class="note" style="margin:12px 0 0">The lid wants around <b>20 mm of section
+depth</b>. A plain rib caps at <b>7.5 mm</b> before it sinks on the show face. So the
+depth has to come from the part's own geometry, a closed section or a second bonded
+moulding. <b>That is a structural decision wearing a moulding rule's clothes</b>, and
+it is why the fourth bullet in the brief is not separable from the first.</p>
+</div></div>
+</section>
+
+<!-- ================= STABILITY ================= -->
+<section id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+<h2>Tipping is arithmetic. The cases are the judgement.</h2>
+<p class="note">One equation: the centre of mass passing over the base edge. What the
+review adds is the cases that are not static.</p>
+
+<div class="grid g2">
+<div class="card"><div class="ch">Inputs</div><div class="cb">
+ <div class="ctl">
+  <div><label class="f" for="i-base">Base width <span class="val" id="v-base">300 mm</span></label>
+   <input type="range" id="i-base" min="180" max="500" step="10" value="300"></div>
+  <div><label class="f" for="i-com">Centre of mass height <span class="val" id="v-com">350 mm</span></label>
+   <input type="range" id="i-com" min="150" max="700" step="10" value="350"></div>
+  <div><label class="f" for="i-mass">Body mass <span class="val" id="v-mass">4.0 kg</span></label>
+   <input type="range" id="i-mass" min="1" max="12" step="0.5" value="4"></div>
+  <div><label class="f" for="i-tgt">Target tip angle <span class="val" id="v-tgt">30&deg;</span></label>
+   <input type="range" id="i-tgt" min="15" max="45" step="1" value="30"></div>
+ </div>
+ <pre id="spre" style="margin-top:14px"></pre>
+</div></div>
+<div class="card"><div class="ch">The cases that actually tip a bin</div><div class="cb">
+<div class="scroll"><table>
+<thead><tr><th class="l">Case</th><th class="l">What moves</th></tr></thead>
+<tbody>
+<tr><td class="l">Lid open and back</td><td class="l">com up and rearward. Usually the worst case</td></tr>
+<tr><td class="l">Pedal pressed</td><td class="l">forward and down, plus a moment</td></tr>
+<tr><td class="l">Liner full, one side</td><td class="l">several kg of lateral offset</td></tr>
+<tr><td class="l">Side knock at hip</td><td class="l">impulse at ~900 mm, not a slow tilt</td></tr>
+</tbody></table></div>
+<p class="note" style="margin:12px 0 0">A bin that passes at 30&deg; closed and empty
+can fail at 18&deg; with the lid open and a full liner. <b>All four are mass-driven</b>,
+so all four need CAD mass properties. A STEP file with no materials assigned is
+geometry, and none of this is answerable from geometry.</p>
+</div></div>
+</div>
+</section>
+
+<!-- ================= SCOPE ================= -->
+<section id="p4" role="tabpanel" aria-labelledby="t4" hidden>
+<h2>What the review covers, and where it stops</h2>
+
+<h3>On "this is not a DFM task"</h3>
+<div class="card"><div class="cb">
+<p class="note" style="margin:0">Agreed, and the line is drawn in the right place.
+Worth flagging one spot where it blurs, because it affects scope. Three of the four
+areas are architecture. The fourth, <i>"ABS part design, wall thicknesses, tolerances,
+structural features"</i>, is partly architecture and partly DFM. Wall and rib geometry
+are structural decisions that happen to be constrained by moulding. <b>Gates, ejectors,
+parting lines and tool actions are DFM and belong with your moulder, later.</b> I scope
+to the first and stop at the boundary, flagging what will bite them without trying to
+pre-empt them.</p>
+</div></div>
+
+<h3>The 40 hours</h3>
+<div class="card"><div class="scroll"><table>
+<thead><tr><th class="l">Area</th><th>Hours</th><th class="l">What lands</th></tr></thead>
+<tbody>
+<tr><td class="l">CAD intake, architecture read</td><td>4</td><td class="l">mass properties, current load path, what the model does not say</td></tr>
+<tr><td class="l">Sealing</td><td>8</td><td class="l">gasket family and durometer against measured perimeter, compression spec with tolerance, groove geometry, set limit</td></tr>
+<tr><td class="l">Mechanisms</td><td>8</td><td class="l">force budget, latch architecture, the magnet question answered either way, candidate parts</td></tr>
+<tr><td class="l">Structural</td><td>8</td><td class="l">tipping cases including lid-open and pedal-down, ballast mass and placement, drop and slam paths</td></tr>
+<tr><td class="l">Injection moulding</td><td>6</td><td class="l">wall and rib strategy against required stiffness, draft audit, tolerance realism on sealing dimensions</td></tr>
+<tr><td class="l">Written review, calc appendix, call</td><td>6</td><td class="l">the document, the live force budget, an hour to argue with me</td></tr>
+<tr class="hl"><td class="l"><b>Total</b></td><td><b>40</b></td><td class="l">about two weeks elapsed</td></tr>
+</tbody></table></div></div>
+
+<h3>What I need to start</h3>
+<div class="card"><div class="cb"><ul>
+<li><b>CAD</b>, native or STEP.</li>
+<li><b>Mass properties, or density per part.</b> This is the row that quietly stops
+reviews. Tipping, ballast and drop are all mass problems.</li>
+<li><b>The intended gasket</b>, if one is chosen. It sets the whole budget.</li>
+<li><b>A target closure feel</b>, as a force or a reference product. "Premium" is not
+a number.</li>
+<li><b>Annual volume</b>, which decides whether co-moulding or a second part is affordable.</li>
+</ul></div></div>
+
+<h3>What I will not hand you</h3>
+<div class="card"><div class="cb"><ul>
+<li>A gasket durometer without the perimeter and the available closure force.</li>
+<li>A wall thickness without the span it has to hold.</li>
+<li>A magnet count without an air gap, because the gap is most of the answer.</li>
+<li>A tolerance stack without knowing which dimensions you can actually hold.</li>
+</ul>
+<p class="note" style="margin:10px 0 0">Those are the four opinions this review is
+designed not to produce.</p></div></div>
+
+<footer>All figures from <code>05_force_budget.js</code>, validated by
+<code>09_validation.js</code> (50 checks). Gasket CFD values bracket typical ASTM
+D1056 closed-cell grades; the above-25% stiffening exponent and the magnet gap decay
+are fitted approximations and are flagged as such in the source. Confirm both against
+supplier curves before committing. Illustrative geometry throughout; no client CAD
+was seen.</footer>
+</section>
+</div>
+
+<script>
+(function(){
+"use strict";
+var tabs=[].slice.call(document.querySelectorAll('nav [role=tab]'));
+function show(id){tabs.forEach(function(t){var s=t.id===id;
+ t.setAttribute('aria-selected',s?'true':'false');
+ document.getElementById(t.getAttribute('aria-controls')).hidden=!s;});}
+tabs.forEach(function(t){t.addEventListener('click',function(){show(t.id);});});
+
+var root=document.documentElement,tg=document.getElementById('theme');
+function cur(){var a=root.getAttribute('data-theme');
+ return a||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');}
+function paint(){tg.textContent=cur()==='dark'?'light':'dark';}
+tg.addEventListener('click',function(){root.setAttribute('data-theme',cur()==='dark'?'light':'dark');paint();});
+paint();
+
+/* ---- the same formulas as 05_force_budget.js ---- */
+var CFD={sponge_soft:0.020,sponge_medium:0.035,sponge_firm:0.055,
+         solid_40shore:0.30,solid_60shore:0.70};
+var LABEL={sponge_soft:'sponge, soft',sponge_medium:'sponge, medium',
+           sponge_firm:'sponge, firm',solid_40shore:'solid 40 Shore A',
+           solid_60shore:'solid 60 Shore A'};
+function cfdAt(base,pct){var r=pct/25;return base*Math.pow(r,r>=1?1.6:1);}
+function force(per,wid,base,pct){return cfdAt(base,pct)*per*wid;}
+function pull(rated,gap){return rated/Math.pow(1+gap/0.9,2);}
+function magnets(f,rated,gap){return Math.ceil(f*1.5/pull(rated,gap));}
+function reqI(w,L,E,d){return 5*w*Math.pow(L,4)/(384*E*d);}
+function flatI(b,t){return b*Math.pow(t,3)/12;}
+function boxI(W,H,t){return (W*Math.pow(H,3)-(W-2*t)*Math.pow(H-2*t,3))/12;}
+function tipDeg(base,com){return Math.atan((base/2)/com)*180/Math.PI;}
+
+var $=function(id){return document.getElementById(id);};
+var n0=function(x){return Math.round(x).toLocaleString('en-GB');};
+
+/* ---- tab 1 ---- */
+function budget(){
+ var per=+$('i-per').value,wid=+$('i-wid').value,cmp=+$('i-cmp').value,
+     gap=+$('i-gap').value,gsk=$('i-gsk').value,rated=+$('i-mag').value;
+ $('v-per').textContent=per+' mm'; $('v-wid').textContent=wid.toFixed(1)+' mm';
+ $('v-cmp').textContent=cmp+'%';   $('v-gap').textContent=gap.toFixed(2)+' mm';
+ $('v-mag').textContent=rated+' N';
+ var F=force(per,wid,CFD[gsk],cmp), M=magnets(F,rated,gap), line=cfdAt(CFD[gsk],cmp)*wid;
+ $('o-force').textContent=n0(F); $('o-kgf').textContent=(F/9.80665).toFixed(1);
+ $('o-mag').textContent=M;       $('o-line').textContent=line.toFixed(2);
+
+ var v=$('verdict');
+ if(M<=6){v.className='verdict v-ok';
+  v.innerHTML='<b>Magnets are viable here.</b> '+M+' at '+pull(rated,gap).toFixed(1)+
+   ' N each covers '+n0(F)+' N with a 1.5 safety factor. Confirm against the supplier’s own gap curve.';}
+ else if(M<=12){v.className='verdict v-warn';
+  v.innerHTML='<b>Marginal.</b> '+M+' magnets is a lot of parts to place and hold in '+
+   'tolerance, and the count doubles if the lid warps. A mechanical latch with magnets for alignment is the safer architecture.';}
+ else {v.className='verdict v-bad';
+  v.innerHTML='<b>Magnets cannot do this.</b> '+n0(F)+' N needs '+M+' of them at this gap. '+
+   'Magnets locate and align; something mechanical has to close. Soften or narrow the gasket, or add a cam or over-centre latch.';}
+
+ var gt=$('gtable'); gt.innerHTML='';
+ Object.keys(CFD).forEach(function(k){
+  var f=force(per,wid,CFD[k],cmp), m=magnets(f,rated,gap);
+  var read=m<=6?'<span class="pill p-ok">magnets ok</span>':
+           m<=12?'<span class="pill p-warn">marginal</span>':
+                 '<span class="pill p-bad">needs a latch</span>';
+  var tr=document.createElement('tr'); if(k===gsk) tr.className='hl';
+  tr.innerHTML='<td class="l">'+LABEL[k]+'</td><td>'+CFD[k].toFixed(3)+'</td><td>'+n0(f)+
+   ' N</td><td>'+(f/9.80665).toFixed(1)+'</td><td>'+m+'</td><td class="l">'+read+'</td>';
+  gt.appendChild(tr);
+ });
+
+ var gp=$('gaptable'); gp.innerHTML='';
+ [[0,'perfect contact, not achievable on a moulding'],
+  [0.3,'realistic with tolerance stack'],
+  [0.8,'a slightly warped lid'],
+  [1.2,'a lid that has taken a set']].forEach(function(r){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td>'+r[0].toFixed(1)+' mm</td><td>'+pull(rated,r[0]).toFixed(1)+
+   ' N</td><td>'+magnets(F,rated,r[0])+'</td><td class="l">'+r[1]+'</td>';
+  gp.appendChild(tr);
+ });
+ section();
+}
+
+/* ---- tab 2 ---- */
+function section(){
+ var per=+$('i-per').value,wid=+$('i-wid').value,cmp=+$('i-cmp').value,gsk=$('i-gsk').value;
+ var L=+$('i-span').value,d=+$('i-defl').value,t=+$('i-wall').value,E=+$('i-mat').value;
+ $('v-span').textContent=L+' mm'; $('v-defl').textContent=d.toFixed(2)+' mm';
+ $('v-wall').textContent=t.toFixed(1)+' mm';
+ var line=cfdAt(CFD[gsk],cmp)*wid;
+ var need=reqI(line,L,E,d), flat=flatI(30,t), box=boxI(30,20,t);
+ $('ipre').textContent=
+  'I_required = 5 w L^4 / (384 E d)\n'+
+  '           = 5 x '+line.toFixed(3)+' x '+L+'^4 / (384 x '+E+' x '+d.toFixed(2)+')\n'+
+  '           = '+n0(need)+' mm^4\n\n'+
+  'flat '+t.toFixed(1)+' mm skin, 30 mm wide   '+flat.toFixed(0).padStart(7)+' mm^4   '+
+   (flat>=need?'passes':(need/flat).toFixed(0)+'x short')+'\n'+
+  '30 x 20 box, '+t.toFixed(1)+' mm wall      '+box.toFixed(0).padStart(7)+' mm^4   '+
+   (box>=need?'passes':(need/box).toFixed(1)+'x short');
+ var v=$('iverdict');
+ if(box>=need){v.className='verdict v-ok';
+  v.innerHTML='A closed 30 x 20 section carries it. The flat skin does not, and no '+
+   'gasket choice rescues a lid that bows.';}
+ else {v.className='verdict v-bad';
+  v.innerHTML='<b>Even a 30 x 20 closed section is short at this span.</b> Shorten the '+
+   'latch spacing before making the lid deeper: the requirement scales with L to the fourth, '+
+   'so halving the span cuts it sixteen fold.';}
+}
+
+/* ---- tab 3 ---- */
+function stability(){
+ var base=+$('i-base').value,com=+$('i-com').value,mass=+$('i-mass').value,tgt=+$('i-tgt').value;
+ $('v-base').textContent=base+' mm'; $('v-com').textContent=com+' mm';
+ $('v-mass').textContent=mass.toFixed(1)+' kg'; $('v-tgt').textContent=tgt+'°';
+ var now=tipDeg(base,com);
+ var targetCom=(base/2)/Math.tan(tgt*Math.PI/180);
+ var out='empty            tan(theta) = '+(base/2)+' / '+com+'\n'+
+         '                 -> '+now.toFixed(1)+' degrees\n\n'+
+         'target           '+tgt+' degrees  ->  com must be <= '+targetCom.toFixed(0)+' mm\n';
+ if(targetCom>=com){out+='\nalready met. No ballast needed.';}
+ else{
+  var den=targetCom-40;
+  if(den<=0){out+='\nNOT REACHABLE by ballast at 40 mm height.\n'+
+    'Widen the base or lower the body mass instead.';}
+  else{
+   var b=mass*(com-targetCom)/den;
+   var newCom=(mass*com+b*40)/(mass+b);
+   out+='ballast at 40 mm '+b.toFixed(2)+' kg\n'+
+        'resulting com    '+newCom.toFixed(0)+' mm\n'+
+        'resulting angle  '+tipDeg(base,newCom).toFixed(1)+' degrees\n'+
+        'total mass       '+(mass+b).toFixed(2)+' kg';
+  }
+ }
+ $('spre').textContent=out;
+}
+
+['i-per','i-wid','i-cmp','i-gap','i-gsk','i-mag'].forEach(function(id){
+ $(id).addEventListener('input',budget);});
+['i-span','i-defl','i-wall','i-mat'].forEach(function(id){
+ $(id).addEventListener('input',section);});
+['i-base','i-com','i-mass','i-tgt'].forEach(function(id){
+ $(id).addEventListener('input',stability);});
+budget(); stability();
+})();
+</script>
+
+</body>
+</html>
